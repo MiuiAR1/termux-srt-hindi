@@ -24,3 +24,4 @@ python tr.py
 ## Dhyan dein
 - Internet zaroori hai.
 - Google block kare to baad mein try karein.
+- ya website ka use kre
